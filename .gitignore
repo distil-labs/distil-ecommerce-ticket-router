@@ -1,0 +1,7 @@
+node_modules/
+models/
+generated/
+PLAN.md
+upload_hf.sh
+*.gguf
+.DS_Store
